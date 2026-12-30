@@ -1,0 +1,8 @@
+{
+  "name": "undercover-online-party-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A room-based multiplayer Undercover party game",
+  "scripts": { "start": "node server.cjs", "test": "node test.cjs" },
+  "engines": { "node": ">=20" }
+}

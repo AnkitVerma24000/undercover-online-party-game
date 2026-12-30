@@ -1,0 +1,5532 @@
+{
+  "food": [
+    [
+      "Tea",
+      "Coffee"
+    ],
+    [
+      "Pizza",
+      "Burger"
+    ],
+    [
+      "Milk",
+      "Yogurt"
+    ],
+    [
+      "Butter",
+      "Cheese"
+    ],
+    [
+      "Rice",
+      "Noodles"
+    ],
+    [
+      "Apple",
+      "Pear"
+    ],
+    [
+      "Mango",
+      "Peach"
+    ],
+    [
+      "Chocolate",
+      "Candy"
+    ],
+    [
+      "Ice cream",
+      "Kulfi"
+    ],
+    [
+      "Bread",
+      "Cake"
+    ],
+    [
+      "Soup",
+      "Curry"
+    ],
+    [
+      "Lemon",
+      "Lime"
+    ],
+    [
+      "Honey",
+      "Sugar"
+    ],
+    [
+      "Pancake",
+      "Waffle"
+    ],
+    [
+      "Juice",
+      "Smoothie"
+    ]
+  ],
+  "animals": [
+    [
+      "Cat",
+      "Tiger"
+    ],
+    [
+      "Dog",
+      "Wolf"
+    ],
+    [
+      "Crow",
+      "Eagle"
+    ],
+    [
+      "Frog",
+      "Toad"
+    ],
+    [
+      "Crocodile",
+      "Alligator"
+    ],
+    [
+      "Horse",
+      "Donkey"
+    ],
+    [
+      "Sheep",
+      "Goat"
+    ],
+    [
+      "Bee",
+      "Wasp"
+    ],
+    [
+      "Dolphin",
+      "Shark"
+    ],
+    [
+      "Rabbit",
+      "Hare"
+    ]
+  ],
+  "household": [
+    [
+      "Toothbrush",
+      "Comb"
+    ],
+    [
+      "Spoon",
+      "Fork"
+    ],
+    [
+      "Pillow",
+      "Cushion"
+    ],
+    [
+      "Blanket",
+      "Quilt"
+    ],
+    [
+      "Mirror",
+      "Window"
+    ],
+    [
+      "Chair",
+      "Stool"
+    ],
+    [
+      "Table",
+      "Desk"
+    ],
+    [
+      "Lamp",
+      "Candle"
+    ],
+    [
+      "Fan",
+      "Air conditioner"
+    ],
+    [
+      "Broom",
+      "Mop"
+    ],
+    [
+      "Soap",
+      "Shampoo"
+    ],
+    [
+      "Towel",
+      "Napkin"
+    ],
+    [
+      "Cup",
+      "Glass"
+    ],
+    [
+      "Plate",
+      "Bowl"
+    ],
+    [
+      "Knife",
+      "Scissors"
+    ]
+  ],
+  "clothing": [
+    [
+      "Shirt",
+      "T-shirt"
+    ],
+    [
+      "Jeans",
+      "Trousers"
+    ],
+    [
+      "Socks",
+      "Shoes"
+    ],
+    [
+      "Hat",
+      "Cap"
+    ],
+    [
+      "Scarf",
+      "Shawl"
+    ],
+    [
+      "Watch",
+      "Bracelet"
+    ],
+    [
+      "Ring",
+      "Necklace"
+    ],
+    [
+      "Umbrella",
+      "Raincoat"
+    ]
+  ],
+  "transport": [
+    [
+      "Bus",
+      "Train"
+    ],
+    [
+      "Car",
+      "Taxi"
+    ],
+    [
+      "Bicycle",
+      "Motorcycle"
+    ],
+    [
+      "Airplane",
+      "Helicopter"
+    ],
+    [
+      "Boat",
+      "Ship"
+    ],
+    [
+      "Truck",
+      "Van"
+    ],
+    [
+      "Metro",
+      "Tram"
+    ],
+    [
+      "Scooter",
+      "Skateboard"
+    ]
+  ],
+  "places": [
+    [
+      "School",
+      "College"
+    ],
+    [
+      "Hospital",
+      "Clinic"
+    ],
+    [
+      "Library",
+      "Bookstore"
+    ],
+    [
+      "Beach",
+      "Island"
+    ],
+    [
+      "Mountain",
+      "Hill"
+    ],
+    [
+      "River",
+      "Lake"
+    ],
+    [
+      "Temple",
+      "Church"
+    ],
+    [
+      "Cinema",
+      "Theatre"
+    ]
+  ],
+  "tech": [
+    [
+      "Phone",
+      "Tablet"
+    ],
+    [
+      "Laptop",
+      "Desktop"
+    ],
+    [
+      "Keyboard",
+      "Piano"
+    ],
+    [
+      "Headphones",
+      "Earphones"
+    ],
+    [
+      "Camera",
+      "Webcam"
+    ],
+    [
+      "Email",
+      "Message"
+    ],
+    [
+      "WhatsApp",
+      "Telegram"
+    ],
+    [
+      "YouTube",
+      "Netflix"
+    ]
+  ],
+  "sports": [
+    [
+      "Cricket",
+      "Baseball"
+    ],
+    [
+      "Football",
+      "Rugby"
+    ],
+    [
+      "Tennis",
+      "Badminton"
+    ],
+    [
+      "Chess",
+      "Ludo"
+    ],
+    [
+      "Guitar",
+      "Violin"
+    ],
+    [
+      "Singer",
+      "Rapper"
+    ],
+    [
+      "Movie",
+      "Drama"
+    ],
+    [
+      "Magician",
+      "Clown"
+    ],
+    [
+      "Painting",
+      "Drawing"
+    ],
+    [
+      "Swimming",
+      "Diving"
+    ]
+  ],
+  "nature": [
+    [
+      "Sun",
+      "Moon"
+    ],
+    [
+      "Rain",
+      "Snow"
+    ],
+    [
+      "Rose",
+      "Lotus"
+    ],
+    [
+      "Forest",
+      "Garden"
+    ],
+    [
+      "Thunder",
+      "Lightning"
+    ],
+    [
+      "Fire",
+      "Lava"
+    ],
+    [
+      "Diamond",
+      "Pearl"
+    ],
+    [
+      "Gold",
+      "Silver"
+    ],
+    [
+      "Cloud",
+      "Fog"
+    ],
+    [
+      "Earthquake",
+      "Tsunami"
+    ]
+  ],
+  "people": [
+    [
+      "Doctor",
+      "Nurse"
+    ],
+    [
+      "Teacher",
+      "Professor"
+    ],
+    [
+      "Police",
+      "Soldier"
+    ],
+    [
+      "Chef",
+      "Waiter"
+    ],
+    [
+      "King",
+      "Emperor"
+    ],
+    [
+      "Detective",
+      "Spy"
+    ],
+    [
+      "Pilot",
+      "Driver"
+    ],
+    [
+      "Farmer",
+      "Gardener"
+    ]
+  ],
+  "custom": [
+    [
+      "Sandwich",
+      "Wrap"
+    ],
+    [
+      "Pasta",
+      "Macaroni"
+    ],
+    [
+      "Fries",
+      "Chips"
+    ],
+    [
+      "Hot dog",
+      "Sausage"
+    ],
+    [
+      "Donut",
+      "Bagel"
+    ],
+    [
+      "Cookie",
+      "Biscuit"
+    ],
+    [
+      "Muffin",
+      "Cupcake"
+    ],
+    [
+      "Omelette",
+      "Scrambled eggs"
+    ],
+    [
+      "Boiled egg",
+      "Fried egg"
+    ],
+    [
+      "Sushi",
+      "Sashimi"
+    ],
+    [
+      "Taco",
+      "Burrito"
+    ],
+    [
+      "Jam",
+      "Jelly"
+    ],
+    [
+      "Ketchup",
+      "Mayonnaise"
+    ],
+    [
+      "Garlic",
+      "Onion"
+    ],
+    [
+      "Popcorn",
+      "Nachos"
+    ],
+    [
+      "Cereal",
+      "Oats"
+    ],
+    [
+      "Custard",
+      "Pudding"
+    ],
+    [
+      "Tiramisu",
+      "Cheesecake"
+    ],
+    [
+      "Brownie",
+      "Fudge"
+    ],
+    [
+      "Lollipop",
+      "Toffee"
+    ],
+    [
+      "Chewing gum",
+      "Bubble gum"
+    ],
+    [
+      "Pepper",
+      "Chilli"
+    ],
+    [
+      "Cola",
+      "Pepsi"
+    ],
+    [
+      "Beer",
+      "Wine"
+    ],
+    [
+      "Whisky",
+      "Vodka"
+    ],
+    [
+      "Milkshake",
+      "Lassi"
+    ],
+    [
+      "Green tea",
+      "Black tea"
+    ],
+    [
+      "Espresso",
+      "Cappuccino"
+    ],
+    [
+      "Latte",
+      "Mocha"
+    ],
+    [
+      "Lemonade",
+      "Soda"
+    ],
+    [
+      "Coconut water",
+      "Sugarcane juice"
+    ],
+    [
+      "Mojito",
+      "Margarita"
+    ],
+    [
+      "Hot chocolate",
+      "Cocoa"
+    ],
+    [
+      "Cold coffee",
+      "Iced tea"
+    ],
+    [
+      "Energy drink",
+      "Sports drink"
+    ],
+    [
+      "Buttermilk",
+      "Curd"
+    ],
+    [
+      "Sprite",
+      "7Up"
+    ],
+    [
+      "Champagne",
+      "Prosecco"
+    ],
+    [
+      "Potato",
+      "Sweet potato"
+    ],
+    [
+      "Carrot",
+      "Radish"
+    ],
+    [
+      "Cabbage",
+      "Cauliflower"
+    ],
+    [
+      "Spinach",
+      "Lettuce"
+    ],
+    [
+      "Banana",
+      "Plantain"
+    ],
+    [
+      "Grapes",
+      "Raisins"
+    ],
+    [
+      "Orange",
+      "Tangerine"
+    ],
+    [
+      "Watermelon",
+      "Muskmelon"
+    ],
+    [
+      "Strawberry",
+      "Raspberry"
+    ],
+    [
+      "Pineapple",
+      "Papaya"
+    ],
+    [
+      "Coconut",
+      "Walnut"
+    ],
+    [
+      "Almond",
+      "Cashew"
+    ],
+    [
+      "Peanut",
+      "Pistachio"
+    ],
+    [
+      "Cucumber",
+      "Zucchini"
+    ],
+    [
+      "Pumpkin",
+      "Squash"
+    ],
+    [
+      "Brinjal",
+      "Capsicum"
+    ],
+    [
+      "Ginger",
+      "Turmeric"
+    ],
+    [
+      "Mint",
+      "Coriander"
+    ],
+    [
+      "Corn",
+      "Wheat"
+    ],
+    [
+      "Lentils",
+      "Chickpeas"
+    ],
+    [
+      "Date",
+      "Fig"
+    ],
+    [
+      "Guava",
+      "Pomegranate"
+    ],
+    [
+      "Blueberry",
+      "Blackberry"
+    ],
+    [
+      "Kiwi",
+      "Avocado"
+    ],
+    [
+      "Mushroom",
+      "Broccoli"
+    ],
+    [
+      "Peas",
+      "Beans"
+    ],
+    [
+      "Samosa",
+      "Kachori"
+    ],
+    [
+      "Roti",
+      "Paratha"
+    ],
+    [
+      "Biryani",
+      "Pulao"
+    ],
+    [
+      "Dosa",
+      "Uttapam"
+    ],
+    [
+      "Gulab jamun",
+      "Rasgulla"
+    ],
+    [
+      "Jalebi",
+      "Imarti"
+    ],
+    [
+      "Lassi",
+      "Chaas"
+    ],
+    [
+      "Pani puri",
+      "Bhel puri"
+    ],
+    [
+      "Paneer",
+      "Tofu"
+    ],
+    [
+      "Idli",
+      "Vada"
+    ],
+    [
+      "Naan",
+      "Kulcha"
+    ],
+    [
+      "Dal",
+      "Sambar"
+    ],
+    [
+      "Chole",
+      "Rajma"
+    ],
+    [
+      "Butter chicken",
+      "Tikka masala"
+    ],
+    [
+      "Tandoori chicken",
+      "Chicken tikka"
+    ],
+    [
+      "Pav bhaji",
+      "Vada pav"
+    ],
+    [
+      "Poha",
+      "Upma"
+    ],
+    [
+      "Khichdi",
+      "Pongal"
+    ],
+    [
+      "Halwa",
+      "Kheer"
+    ],
+    [
+      "Ladoo",
+      "Barfi"
+    ],
+    [
+      "Peda",
+      "Rasmalai"
+    ],
+    [
+      "Chai",
+      "Masala chai"
+    ],
+    [
+      "Filter coffee",
+      "Instant coffee"
+    ],
+    [
+      "Momos",
+      "Dumplings"
+    ],
+    [
+      "Maggi",
+      "Yippee"
+    ],
+    [
+      "Aloo tikki",
+      "Dahi puri"
+    ],
+    [
+      "Dhokla",
+      "Khandvi"
+    ],
+    [
+      "Thepla",
+      "Puri"
+    ],
+    [
+      "Gajar halwa",
+      "Moong dal halwa"
+    ],
+    [
+      "Rabri",
+      "Basundi"
+    ],
+    [
+      "Seekh kebab",
+      "Shami kebab"
+    ],
+    [
+      "Korma",
+      "Rogan josh"
+    ],
+    [
+      "Paneer tikka",
+      "Hara bhara kabab"
+    ],
+    [
+      "Raita",
+      "Chutney"
+    ],
+    [
+      "Papad",
+      "Namkeen"
+    ],
+    [
+      "Sheer khurma",
+      "Phirni"
+    ],
+    [
+      "Mysore pak",
+      "Soan papdi"
+    ],
+    [
+      "Modak",
+      "Puran poli"
+    ],
+    [
+      "Chikki",
+      "Gajak"
+    ],
+    [
+      "Lemon rice",
+      "Curd rice"
+    ],
+    [
+      "Bhature",
+      "Luchi"
+    ],
+    [
+      "Egg curry",
+      "Chicken curry"
+    ],
+    [
+      "Lion",
+      "Leopard"
+    ],
+    [
+      "Cheetah",
+      "Jaguar"
+    ],
+    [
+      "Elephant",
+      "Rhino"
+    ],
+    [
+      "Monkey",
+      "Gorilla"
+    ],
+    [
+      "Bear",
+      "Panda"
+    ],
+    [
+      "Deer",
+      "Antelope"
+    ],
+    [
+      "Camel",
+      "Llama"
+    ],
+    [
+      "Cow",
+      "Buffalo"
+    ],
+    [
+      "Pig",
+      "Boar"
+    ],
+    [
+      "Duck",
+      "Goose"
+    ],
+    [
+      "Chicken",
+      "Turkey"
+    ],
+    [
+      "Parrot",
+      "Macaw"
+    ],
+    [
+      "Owl",
+      "Bat"
+    ],
+    [
+      "Snake",
+      "Lizard"
+    ],
+    [
+      "Turtle",
+      "Tortoise"
+    ],
+    [
+      "Butterfly",
+      "Moth"
+    ],
+    [
+      "Ant",
+      "Termite"
+    ],
+    [
+      "Mosquito",
+      "Housefly"
+    ],
+    [
+      "Spider",
+      "Scorpion"
+    ],
+    [
+      "Whale",
+      "Orca"
+    ],
+    [
+      "Octopus",
+      "Squid"
+    ],
+    [
+      "Crab",
+      "Lobster"
+    ],
+    [
+      "Penguin",
+      "Seagull"
+    ],
+    [
+      "Peacock",
+      "Swan"
+    ],
+    [
+      "Fox",
+      "Jackal"
+    ],
+    [
+      "Kangaroo",
+      "Koala"
+    ],
+    [
+      "Squirrel",
+      "Chipmunk"
+    ],
+    [
+      "Rat",
+      "Mouse"
+    ],
+    [
+      "Cobra",
+      "Python"
+    ],
+    [
+      "Giraffe",
+      "Zebra"
+    ],
+    [
+      "Hippo",
+      "Walrus"
+    ],
+    [
+      "Sparrow",
+      "Pigeon"
+    ],
+    [
+      "Sofa",
+      "Bed"
+    ],
+    [
+      "Fridge",
+      "Freezer"
+    ],
+    [
+      "Oven",
+      "Microwave"
+    ],
+    [
+      "Kettle",
+      "Teapot"
+    ],
+    [
+      "Pan",
+      "Pot"
+    ],
+    [
+      "Key",
+      "Lock"
+    ],
+    [
+      "Door",
+      "Gate"
+    ],
+    [
+      "Curtain",
+      "Blinds"
+    ],
+    [
+      "Carpet",
+      "Rug"
+    ],
+    [
+      "Clock",
+      "Alarm"
+    ],
+    [
+      "Bulb",
+      "Tube light"
+    ],
+    [
+      "Iron",
+      "Hair dryer"
+    ],
+    [
+      "Washing machine",
+      "Dishwasher"
+    ],
+    [
+      "Mixer",
+      "Blender"
+    ],
+    [
+      "Pen",
+      "Pencil"
+    ],
+    [
+      "Stapler",
+      "Paper clip"
+    ],
+    [
+      "Glue",
+      "Tape"
+    ],
+    [
+      "Hammer",
+      "Screwdriver"
+    ],
+    [
+      "Torch",
+      "Lantern"
+    ],
+    [
+      "Battery",
+      "Charger"
+    ],
+    [
+      "Razor",
+      "Trimmer"
+    ],
+    [
+      "Perfume",
+      "Deodorant"
+    ],
+    [
+      "Toothpaste",
+      "Mouthwash"
+    ],
+    [
+      "Lipstick",
+      "Nail polish"
+    ],
+    [
+      "Sari",
+      "Lehenga"
+    ],
+    [
+      "Kurta",
+      "Sherwani"
+    ],
+    [
+      "Jacket",
+      "Blazer"
+    ],
+    [
+      "Sweater",
+      "Hoodie"
+    ],
+    [
+      "Skirt",
+      "Shorts"
+    ],
+    [
+      "Dress",
+      "Gown"
+    ],
+    [
+      "Tie",
+      "Bow tie"
+    ],
+    [
+      "Sandals",
+      "Slippers"
+    ],
+    [
+      "Boots",
+      "Sneakers"
+    ],
+    [
+      "Gloves",
+      "Mittens"
+    ],
+    [
+      "Sunglasses",
+      "Spectacles"
+    ],
+    [
+      "Bag",
+      "Backpack"
+    ],
+    [
+      "Wallet",
+      "Purse"
+    ],
+    [
+      "Bangles",
+      "Earrings"
+    ],
+    [
+      "Dhoti",
+      "Lungi"
+    ],
+    [
+      "Vest",
+      "Tank top"
+    ],
+    [
+      "Jeans",
+      "Leggings"
+    ],
+    [
+      "Heels",
+      "Flats"
+    ],
+    [
+      "Helmet",
+      "Mask"
+    ],
+    [
+      "Crown",
+      "Tiara"
+    ],
+    [
+      "Ambulance",
+      "Fire truck"
+    ],
+    [
+      "Rickshaw",
+      "Tuk-tuk"
+    ],
+    [
+      "Jeep",
+      "SUV"
+    ],
+    [
+      "Tractor",
+      "Bulldozer"
+    ],
+    [
+      "Rocket",
+      "Spaceship"
+    ],
+    [
+      "Submarine",
+      "Yacht"
+    ],
+    [
+      "Ferry",
+      "Cruise ship"
+    ],
+    [
+      "Flyover",
+      "Bridge"
+    ],
+    [
+      "Airport",
+      "Railway station"
+    ],
+    [
+      "Bus stop",
+      "Bus stand"
+    ],
+    [
+      "Parachute",
+      "Paraglider"
+    ],
+    [
+      "Jet ski",
+      "Speedboat"
+    ],
+    [
+      "Drone",
+      "Kite"
+    ],
+    [
+      "Auto",
+      "Cycle rickshaw"
+    ],
+    [
+      "Lorry",
+      "Container truck"
+    ],
+    [
+      "Traffic light",
+      "Zebra crossing"
+    ],
+    [
+      "Petrol",
+      "Diesel"
+    ],
+    [
+      "Tyre",
+      "Wheel"
+    ],
+    [
+      "Park",
+      "Playground"
+    ],
+    [
+      "Mall",
+      "Market"
+    ],
+    [
+      "Restaurant",
+      "Cafe"
+    ],
+    [
+      "Hotel",
+      "Resort"
+    ],
+    [
+      "Gym",
+      "Yoga class"
+    ],
+    [
+      "Museum",
+      "Zoo"
+    ],
+    [
+      "Bank",
+      "ATM"
+    ],
+    [
+      "Post office",
+      "Courier office"
+    ],
+    [
+      "Police station",
+      "Court"
+    ],
+    [
+      "Village",
+      "Town"
+    ],
+    [
+      "Desert",
+      "Savannah"
+    ],
+    [
+      "Jungle",
+      "Rainforest"
+    ],
+    [
+      "Cave",
+      "Tunnel"
+    ],
+    [
+      "Waterfall",
+      "Fountain"
+    ],
+    [
+      "Palace",
+      "Fort"
+    ],
+    [
+      "Mosque",
+      "Gurudwara"
+    ],
+    [
+      "Stadium",
+      "Arena"
+    ],
+    [
+      "Farm",
+      "Ranch"
+    ],
+    [
+      "Factory",
+      "Warehouse"
+    ],
+    [
+      "Kitchen",
+      "Dining room"
+    ],
+    [
+      "Balcony",
+      "Terrace"
+    ],
+    [
+      "Office",
+      "Cubicle"
+    ],
+    [
+      "Garage",
+      "Parking lot"
+    ],
+    [
+      "Lighthouse",
+      "Tower"
+    ],
+    [
+      "Castle",
+      "Mansion"
+    ],
+    [
+      "Mouse",
+      "Touchpad"
+    ],
+    [
+      "Monitor",
+      "TV"
+    ],
+    [
+      "Printer",
+      "Scanner"
+    ],
+    [
+      "Router",
+      "Modem"
+    ],
+    [
+      "Pendrive",
+      "Hard disk"
+    ],
+    [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    [
+      "Charger",
+      "Power bank"
+    ],
+    [
+      "Smartwatch",
+      "Fitness band"
+    ],
+    [
+      "Android",
+      "iOS"
+    ],
+    [
+      "Google",
+      "Bing"
+    ],
+    [
+      "Chrome",
+      "Firefox"
+    ],
+    [
+      "Windows",
+      "Linux"
+    ],
+    [
+      "Instagram",
+      "Snapchat"
+    ],
+    [
+      "Facebook",
+      "Twitter"
+    ],
+    [
+      "Reels",
+      "YouTube Shorts"
+    ],
+    [
+      "Zoom",
+      "Google Meet"
+    ],
+    [
+      "Amazon",
+      "Flipkart"
+    ],
+    [
+      "Swiggy",
+      "Zomato"
+    ],
+    [
+      "Paytm",
+      "PhonePe"
+    ],
+    [
+      "Spotify",
+      "JioSaavn"
+    ],
+    [
+      "Gmail",
+      "Outlook"
+    ],
+    [
+      "Excel",
+      "Google Sheets"
+    ],
+    [
+      "PowerPoint",
+      "Canva"
+    ],
+    [
+      "Alexa",
+      "Siri"
+    ],
+    [
+      "Python",
+      "Java"
+    ],
+    [
+      "Bug",
+      "Virus"
+    ],
+    [
+      "Emoji",
+      "Sticker"
+    ],
+    [
+      "Selfie",
+      "Screenshot"
+    ],
+    [
+      "Hashtag",
+      "Mention"
+    ],
+    [
+      "Podcast",
+      "Radio"
+    ],
+    [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    [
+      "Hacker",
+      "Programmer"
+    ],
+    [
+      "Hockey",
+      "Polo"
+    ],
+    [
+      "Golf",
+      "Mini golf"
+    ],
+    [
+      "Boxing",
+      "Wrestling"
+    ],
+    [
+      "Karate",
+      "Judo"
+    ],
+    [
+      "Kabaddi",
+      "Kho-kho"
+    ],
+    [
+      "Basketball",
+      "Volleyball"
+    ],
+    [
+      "Table tennis",
+      "Squash"
+    ],
+    [
+      "Archery",
+      "Shooting"
+    ],
+    [
+      "Marathon",
+      "Triathlon"
+    ],
+    [
+      "Yoga",
+      "Pilates"
+    ],
+    [
+      "Skiing",
+      "Snowboarding"
+    ],
+    [
+      "Surfing",
+      "Sailing"
+    ],
+    [
+      "Referee",
+      "Umpire"
+    ],
+    [
+      "Trophy",
+      "Medal"
+    ],
+    [
+      "Olympics",
+      "World Cup"
+    ],
+    [
+      "Goalkeeper",
+      "Wicketkeeper"
+    ],
+    [
+      "Chess",
+      "Carrom"
+    ],
+    [
+      "Cards",
+      "Dice"
+    ],
+    [
+      "Rubik's cube",
+      "Sudoku"
+    ],
+    [
+      "Jigsaw",
+      "Crossword"
+    ],
+    [
+      "Bowling",
+      "Billiards"
+    ],
+    [
+      "Rock climbing",
+      "Trekking"
+    ],
+    [
+      "Camping",
+      "Picnic"
+    ],
+    [
+      "Fishing",
+      "Hunting"
+    ],
+    [
+      "Skydiving",
+      "Bungee jumping"
+    ],
+    [
+      "Virat Kohli",
+      "Rohit Sharma"
+    ],
+    [
+      "MS Dhoni",
+      "Rishabh Pant"
+    ],
+    [
+      "Sachin Tendulkar",
+      "Rahul Dravid"
+    ],
+    [
+      "Sourav Ganguly",
+      "Kapil Dev"
+    ],
+    [
+      "Jasprit Bumrah",
+      "Mohammed Shami"
+    ],
+    [
+      "Hardik Pandya",
+      "Ravindra Jadeja"
+    ],
+    [
+      "Ravichandran Ashwin",
+      "Kuldeep Yadav"
+    ],
+    [
+      "Shubman Gill",
+      "Yashasvi Jaiswal"
+    ],
+    [
+      "Suryakumar Yadav",
+      "KL Rahul"
+    ],
+    [
+      "Yuvraj Singh",
+      "Suresh Raina"
+    ],
+    [
+      "Virender Sehwag",
+      "Gautam Gambhir"
+    ],
+    [
+      "Anil Kumble",
+      "Harbhajan Singh"
+    ],
+    [
+      "Mumbai Indians",
+      "Chennai Super Kings"
+    ],
+    [
+      "Royal Challengers",
+      "Kolkata Knight Riders"
+    ],
+    [
+      "Rajasthan Royals",
+      "Delhi Capitals"
+    ],
+    [
+      "Sunrisers Hyderabad",
+      "Punjab Kings"
+    ],
+    [
+      "IPL",
+      "Big Bash"
+    ],
+    [
+      "Test match",
+      "ODI"
+    ],
+    [
+      "T20",
+      "T10"
+    ],
+    [
+      "World Cup",
+      "Champions Trophy"
+    ],
+    [
+      "Wankhede",
+      "Eden Gardens"
+    ],
+    [
+      "Lord's",
+      "MCG"
+    ],
+    [
+      "Ricky Ponting",
+      "Steve Smith"
+    ],
+    [
+      "Brian Lara",
+      "Chris Gayle"
+    ],
+    [
+      "Shane Warne",
+      "Muttiah Muralitharan"
+    ],
+    [
+      "Wasim Akram",
+      "Shoaib Akhtar"
+    ],
+    [
+      "Babar Azam",
+      "Shaheen Afridi"
+    ],
+    [
+      "Joe Root",
+      "Ben Stokes"
+    ],
+    [
+      "Kane Williamson",
+      "Trent Boult"
+    ],
+    [
+      "David Warner",
+      "Glenn Maxwell"
+    ],
+    [
+      "AB de Villiers",
+      "Jacques Kallis"
+    ],
+    [
+      "Googly",
+      "Yorker"
+    ],
+    [
+      "Six",
+      "Four"
+    ],
+    [
+      "Century",
+      "Half century"
+    ],
+    [
+      "Bouncer",
+      "Beamer"
+    ],
+    [
+      "Wicket",
+      "Boundary"
+    ],
+    [
+      "Lionel Messi",
+      "Cristiano Ronaldo"
+    ],
+    [
+      "Neymar",
+      "Mbappe"
+    ],
+    [
+      "Haaland",
+      "Lewandowski"
+    ],
+    [
+      "Real Madrid",
+      "Barcelona"
+    ],
+    [
+      "Manchester United",
+      "Manchester City"
+    ],
+    [
+      "Liverpool",
+      "Arsenal"
+    ],
+    [
+      "Chelsea",
+      "Tottenham"
+    ],
+    [
+      "Bayern Munich",
+      "Dortmund"
+    ],
+    [
+      "Juventus",
+      "AC Milan"
+    ],
+    [
+      "Brazil",
+      "Argentina"
+    ],
+    [
+      "France",
+      "Germany"
+    ],
+    [
+      "England",
+      "Spain"
+    ],
+    [
+      "Pele",
+      "Maradona"
+    ],
+    [
+      "Zidane",
+      "Beckham"
+    ],
+    [
+      "Sunil Chhetri",
+      "Bhaichung Bhutia"
+    ],
+    [
+      "Premier League",
+      "La Liga"
+    ],
+    [
+      "Champions League",
+      "Europa League"
+    ],
+    [
+      "Red card",
+      "Yellow card"
+    ],
+    [
+      "Penalty",
+      "Free kick"
+    ],
+    [
+      "Offside",
+      "Foul"
+    ],
+    [
+      "Ballon d'Or",
+      "Golden Boot"
+    ],
+    [
+      "Neeraj Chopra",
+      "Abhinav Bindra"
+    ],
+    [
+      "PV Sindhu",
+      "Saina Nehwal"
+    ],
+    [
+      "Mary Kom",
+      "Sakshi Malik"
+    ],
+    [
+      "Usain Bolt",
+      "Carl Lewis"
+    ],
+    [
+      "Michael Phelps",
+      "Ian Thorpe"
+    ],
+    [
+      "Roger Federer",
+      "Rafael Nadal"
+    ],
+    [
+      "Novak Djokovic",
+      "Andy Murray"
+    ],
+    [
+      "Serena Williams",
+      "Venus Williams"
+    ],
+    [
+      "Sania Mirza",
+      "Leander Paes"
+    ],
+    [
+      "LeBron James",
+      "Michael Jordan"
+    ],
+    [
+      "Stephen Curry",
+      "Kobe Bryant"
+    ],
+    [
+      "Mike Tyson",
+      "Muhammad Ali"
+    ],
+    [
+      "Lewis Hamilton",
+      "Max Verstappen"
+    ],
+    [
+      "Tiger Woods",
+      "Rory McIlroy"
+    ],
+    [
+      "Viswanathan Anand",
+      "Magnus Carlsen"
+    ],
+    [
+      "Dhyan Chand",
+      "Milkha Singh"
+    ],
+    [
+      "Formula 1",
+      "MotoGP"
+    ],
+    [
+      "NBA",
+      "NFL"
+    ],
+    [
+      "Lake",
+      "Pond"
+    ],
+    [
+      "Island",
+      "Peninsula"
+    ],
+    [
+      "Volcano",
+      "Geyser"
+    ],
+    [
+      "Ocean",
+      "Sea"
+    ],
+    [
+      "Sunrise",
+      "Sunset"
+    ],
+    [
+      "Rainbow",
+      "Aurora"
+    ],
+    [
+      "Star",
+      "Planet"
+    ],
+    [
+      "Comet",
+      "Meteor"
+    ],
+    [
+      "Galaxy",
+      "Universe"
+    ],
+    [
+      "Earth",
+      "Mars"
+    ],
+    [
+      "Jupiter",
+      "Saturn"
+    ],
+    [
+      "Eclipse",
+      "Full moon"
+    ],
+    [
+      "Storm",
+      "Hurricane"
+    ],
+    [
+      "Tornado",
+      "Cyclone"
+    ],
+    [
+      "Flood",
+      "Drought"
+    ],
+    [
+      "Summer",
+      "Spring"
+    ],
+    [
+      "Winter",
+      "Autumn"
+    ],
+    [
+      "Monsoon",
+      "Drizzle"
+    ],
+    [
+      "Sand",
+      "Soil"
+    ],
+    [
+      "Rock",
+      "Stone"
+    ],
+    [
+      "Coal",
+      "Charcoal"
+    ],
+    [
+      "Wood",
+      "Bamboo"
+    ],
+    [
+      "Grass",
+      "Moss"
+    ],
+    [
+      "Tree",
+      "Bush"
+    ],
+    [
+      "Cactus",
+      "Aloe vera"
+    ],
+    [
+      "Sunflower",
+      "Marigold"
+    ],
+    [
+      "Jasmine",
+      "Lavender"
+    ],
+    [
+      "Tulip",
+      "Daisy"
+    ],
+    [
+      "Seed",
+      "Sapling"
+    ],
+    [
+      "Leaf",
+      "Petal"
+    ],
+    [
+      "Wind",
+      "Breeze"
+    ],
+    [
+      "Ice",
+      "Frost"
+    ],
+    [
+      "Iron",
+      "Steel"
+    ],
+    [
+      "Copper",
+      "Brass"
+    ],
+    [
+      "Ruby",
+      "Emerald"
+    ],
+    [
+      "Sapphire",
+      "Opal"
+    ],
+    [
+      "Salt",
+      "Sugar"
+    ],
+    [
+      "Lawyer",
+      "Judge"
+    ],
+    [
+      "Engineer",
+      "Architect"
+    ],
+    [
+      "Scientist",
+      "Inventor"
+    ],
+    [
+      "Artist",
+      "Designer"
+    ],
+    [
+      "Actor",
+      "Director"
+    ],
+    [
+      "Writer",
+      "Poet"
+    ],
+    [
+      "Journalist",
+      "Reporter"
+    ],
+    [
+      "Barber",
+      "Hairdresser"
+    ],
+    [
+      "Plumber",
+      "Electrician"
+    ],
+    [
+      "Carpenter",
+      "Mason"
+    ],
+    [
+      "Tailor",
+      "Cobbler"
+    ],
+    [
+      "Mechanic",
+      "Technician"
+    ],
+    [
+      "Banker",
+      "Accountant"
+    ],
+    [
+      "CEO",
+      "Manager"
+    ],
+    [
+      "Intern",
+      "Trainee"
+    ],
+    [
+      "Monk",
+      "Priest"
+    ],
+    [
+      "Mother",
+      "Grandmother"
+    ],
+    [
+      "Father",
+      "Uncle"
+    ],
+    [
+      "Brother",
+      "Cousin"
+    ],
+    [
+      "Husband",
+      "Boyfriend"
+    ],
+    [
+      "Baby",
+      "Toddler"
+    ],
+    [
+      "Friend",
+      "Best friend"
+    ],
+    [
+      "Neighbour",
+      "Stranger"
+    ],
+    [
+      "Millionaire",
+      "Billionaire"
+    ],
+    [
+      "Prime Minister",
+      "President"
+    ],
+    [
+      "Thief",
+      "Robber"
+    ],
+    [
+      "Pirate",
+      "Cowboy"
+    ],
+    [
+      "Ninja",
+      "Samurai"
+    ],
+    [
+      "Astronaut",
+      "Alien"
+    ],
+    [
+      "Witch",
+      "Wizard"
+    ],
+    [
+      "Vampire",
+      "Zombie"
+    ],
+    [
+      "Angel",
+      "Fairy"
+    ],
+    [
+      "Ghost",
+      "Demon"
+    ],
+    [
+      "Santa Claus",
+      "Easter bunny"
+    ],
+    [
+      "Diwali",
+      "Holi"
+    ],
+    [
+      "Auto rickshaw",
+      "Taxi"
+    ],
+    [
+      "Bollywood",
+      "Hollywood"
+    ],
+    [
+      "Mumbai",
+      "Delhi"
+    ],
+    [
+      "Taj Mahal",
+      "Red Fort"
+    ],
+    [
+      "Chai wallah",
+      "Coffee barista"
+    ],
+    [
+      "Cricket",
+      "Kabaddi"
+    ],
+    [
+      "Mehendi",
+      "Rangoli"
+    ],
+    [
+      "Bindi",
+      "Tilak"
+    ],
+    [
+      "Dupatta",
+      "Stole"
+    ],
+    [
+      "Tabla",
+      "Dholak"
+    ],
+    [
+      "Yoga",
+      "Ayurveda"
+    ],
+    [
+      "Ganga",
+      "Yamuna"
+    ],
+    [
+      "Indian Railways",
+      "Metro"
+    ],
+    [
+      "Rupee",
+      "Paisa"
+    ],
+    [
+      "Aadhaar",
+      "PAN card"
+    ],
+    [
+      "Cow",
+      "Bullock"
+    ],
+    [
+      "Tiffin",
+      "Lunch box"
+    ],
+    [
+      "Mangoes",
+      "Lychees"
+    ],
+    [
+      "Ghee",
+      "Butter"
+    ],
+    [
+      "Sadhu",
+      "Pandit"
+    ],
+    [
+      "Bazaar",
+      "Mall"
+    ],
+    [
+      "Iron Man",
+      "Captain America"
+    ],
+    [
+      "Thor",
+      "Hulk"
+    ],
+    [
+      "Black Widow",
+      "Hawkeye"
+    ],
+    [
+      "Spider-Man",
+      "Ant-Man"
+    ],
+    [
+      "Doctor Strange",
+      "Scarlet Witch"
+    ],
+    [
+      "Black Panther",
+      "Falcon"
+    ],
+    [
+      "Thanos",
+      "Loki"
+    ],
+    [
+      "Ultron",
+      "Vision"
+    ],
+    [
+      "Wolverine",
+      "Deadpool"
+    ],
+    [
+      "Magneto",
+      "Professor X"
+    ],
+    [
+      "Storm",
+      "Jean Grey"
+    ],
+    [
+      "Cyclops",
+      "Beast"
+    ],
+    [
+      "Venom",
+      "Carnage"
+    ],
+    [
+      "Green Goblin",
+      "Doctor Octopus"
+    ],
+    [
+      "Captain Marvel",
+      "Ms. Marvel"
+    ],
+    [
+      "Nick Fury",
+      "Phil Coulson"
+    ],
+    [
+      "Winter Soldier",
+      "Red Skull"
+    ],
+    [
+      "Star-Lord",
+      "Rocket Raccoon"
+    ],
+    [
+      "Groot",
+      "Drax"
+    ],
+    [
+      "Gamora",
+      "Nebula"
+    ],
+    [
+      "Mantis",
+      "Wasp"
+    ],
+    [
+      "Shang-Chi",
+      "Iron Fist"
+    ],
+    [
+      "Moon Knight",
+      "Blade"
+    ],
+    [
+      "Daredevil",
+      "Punisher"
+    ],
+    [
+      "Kingpin",
+      "Bullseye"
+    ],
+    [
+      "Mr. Fantastic",
+      "Invisible Woman"
+    ],
+    [
+      "Human Torch",
+      "Thing"
+    ],
+    [
+      "Silver Surfer",
+      "Galactus"
+    ],
+    [
+      "Doctor Doom",
+      "Kang"
+    ],
+    [
+      "Hela",
+      "Surtur"
+    ],
+    [
+      "Odin",
+      "Heimdall"
+    ],
+    [
+      "Asgard",
+      "Wakanda"
+    ],
+    [
+      "Avengers",
+      "X-Men"
+    ],
+    [
+      "Guardians of the Galaxy",
+      "Fantastic Four"
+    ],
+    [
+      "S.H.I.E.L.D.",
+      "Hydra"
+    ],
+    [
+      "Mjolnir",
+      "Stormbreaker"
+    ],
+    [
+      "Tesseract",
+      "Mind Stone"
+    ],
+    [
+      "Quantum Realm",
+      "Multiverse"
+    ],
+    [
+      "Endgame",
+      "Infinity War"
+    ],
+    [
+      "Kamala Khan",
+      "Miles Morales"
+    ],
+    [
+      "Peter Parker",
+      "Tony Stark"
+    ],
+    [
+      "Steve Rogers",
+      "Bucky Barnes"
+    ],
+    [
+      "Natasha Romanoff",
+      "Wanda Maximoff"
+    ],
+    [
+      "Stephen Strange",
+      "Wong"
+    ],
+    [
+      "Shuri",
+      "Okoye"
+    ],
+    [
+      "Tom Holland",
+      "Tobey Maguire"
+    ],
+    [
+      "Robert Downey Jr.",
+      "Chris Evans"
+    ],
+    [
+      "Chris Hemsworth",
+      "Chris Pratt"
+    ],
+    [
+      "Scarlett Johansson",
+      "Elizabeth Olsen"
+    ],
+    [
+      "Mark Ruffalo",
+      "Jeremy Renner"
+    ],
+    [
+      "Hugh Jackman",
+      "Ryan Reynolds"
+    ],
+    [
+      "Batman",
+      "Superman"
+    ],
+    [
+      "Wonder Woman",
+      "Supergirl"
+    ],
+    [
+      "Flash",
+      "Aquaman"
+    ],
+    [
+      "Green Lantern",
+      "Green Arrow"
+    ],
+    [
+      "Cyborg",
+      "Martian Manhunter"
+    ],
+    [
+      "Joker",
+      "Harley Quinn"
+    ],
+    [
+      "Lex Luthor",
+      "General Zod"
+    ],
+    [
+      "Darkseid",
+      "Doomsday"
+    ],
+    [
+      "Penguin",
+      "Riddler"
+    ],
+    [
+      "Catwoman",
+      "Poison Ivy"
+    ],
+    [
+      "Two-Face",
+      "Scarecrow"
+    ],
+    [
+      "Bane",
+      "Killer Croc"
+    ],
+    [
+      "Robin",
+      "Nightwing"
+    ],
+    [
+      "Batgirl",
+      "Batwoman"
+    ],
+    [
+      "Alfred",
+      "Commissioner Gordon"
+    ],
+    [
+      "Gotham",
+      "Metropolis"
+    ],
+    [
+      "Arkham Asylum",
+      "Batcave"
+    ],
+    [
+      "Batmobile",
+      "Batwing"
+    ],
+    [
+      "Bruce Wayne",
+      "Clark Kent"
+    ],
+    [
+      "Lois Lane",
+      "Vicki Vale"
+    ],
+    [
+      "Justice League",
+      "Teen Titans"
+    ],
+    [
+      "Suicide Squad",
+      "Justice Society"
+    ],
+    [
+      "Shazam",
+      "Black Adam"
+    ],
+    [
+      "Blue Beetle",
+      "Booster Gold"
+    ],
+    [
+      "Constantine",
+      "Zatanna"
+    ],
+    [
+      "Raven",
+      "Starfire"
+    ],
+    [
+      "Deathstroke",
+      "Deadshot"
+    ],
+    [
+      "Black Canary",
+      "Huntress"
+    ],
+    [
+      "Hawkman",
+      "Atom"
+    ],
+    [
+      "Kryptonite",
+      "Red Kryptonite"
+    ],
+    [
+      "Krypton",
+      "Themyscira"
+    ],
+    [
+      "Ben Affleck",
+      "Christian Bale"
+    ],
+    [
+      "Henry Cavill",
+      "Brandon Routh"
+    ],
+    [
+      "Robert Pattinson",
+      "Michael Keaton"
+    ],
+    [
+      "Heath Ledger",
+      "Joaquin Phoenix"
+    ],
+    [
+      "Gal Gadot",
+      "Margot Robbie"
+    ],
+    [
+      "Jason Momoa",
+      "Ezra Miller"
+    ],
+    [
+      "Man of Steel",
+      "The Dark Knight"
+    ],
+    [
+      "Aquaman",
+      "Namor"
+    ],
+    [
+      "Batman",
+      "Iron Man"
+    ],
+    [
+      "Superman",
+      "Thor"
+    ],
+    [
+      "Joker",
+      "Thanos"
+    ],
+    [
+      "Flash",
+      "Quicksilver"
+    ],
+    [
+      "Wonder Woman",
+      "Captain Marvel"
+    ],
+    [
+      "Green Lantern",
+      "Nova"
+    ],
+    [
+      "Hawkman",
+      "Falcon"
+    ],
+    [
+      "Lex Luthor",
+      "Doctor Doom"
+    ],
+    [
+      "Justice League",
+      "Avengers"
+    ],
+    [
+      "Darkseid",
+      "Galactus"
+    ],
+    [
+      "Catwoman",
+      "Black Widow"
+    ],
+    [
+      "Cyborg",
+      "Vision"
+    ],
+    [
+      "Robin",
+      "Spider-Man"
+    ],
+    [
+      "Deathstroke",
+      "Deadpool"
+    ],
+    [
+      "Zatanna",
+      "Doctor Strange"
+    ],
+    [
+      "Black Adam",
+      "Hulk"
+    ],
+    [
+      "Gotham",
+      "New York"
+    ],
+    [
+      "Wayne Enterprises",
+      "Stark Industries"
+    ],
+    [
+      "3 Idiots",
+      "PK"
+    ],
+    [
+      "Dangal",
+      "Sultan"
+    ],
+    [
+      "Sholay",
+      "Deewar"
+    ],
+    [
+      "Dilwale Dulhania Le Jayenge",
+      "Kuch Kuch Hota Hai"
+    ],
+    [
+      "Kabhi Khushi Kabhie Gham",
+      "Kabhi Alvida Naa Kehna"
+    ],
+    [
+      "Lagaan",
+      "Swades"
+    ],
+    [
+      "Munna Bhai MBBS",
+      "Lage Raho Munna Bhai"
+    ],
+    [
+      "Dhoom",
+      "Race"
+    ],
+    [
+      "Golmaal",
+      "Hera Pheri"
+    ],
+    [
+      "Welcome",
+      "Housefull"
+    ],
+    [
+      "Singham",
+      "Simmba"
+    ],
+    [
+      "Dabangg",
+      "Wanted"
+    ],
+    [
+      "Bajrangi Bhaijaan",
+      "Tiger Zinda Hai"
+    ],
+    [
+      "Pathaan",
+      "War"
+    ],
+    [
+      "Jawan",
+      "Animal"
+    ],
+    [
+      "Animal",
+      "Kabir Singh"
+    ],
+    [
+      "KGF",
+      "Pushpa"
+    ],
+    [
+      "Baahubali",
+      "RRR"
+    ],
+    [
+      "Pushpa",
+      "Salaar"
+    ],
+    [
+      "Kalki 2898 AD",
+      "Brahmastra"
+    ],
+    [
+      "Gully Boy",
+      "Rock On"
+    ],
+    [
+      "Zindagi Na Milegi Dobara",
+      "Dil Chahta Hai"
+    ],
+    [
+      "Yeh Jawaani Hai Deewani",
+      "Wake Up Sid"
+    ],
+    [
+      "Veer-Zaara",
+      "Jab Tak Hai Jaan"
+    ],
+    [
+      "Rockstar",
+      "Tamasha"
+    ],
+    [
+      "Barfi",
+      "Jagga Jasoos"
+    ],
+    [
+      "Queen",
+      "English Vinglish"
+    ],
+    [
+      "Piku",
+      "Pink"
+    ],
+    [
+      "Kahaani",
+      "Talaash"
+    ],
+    [
+      "Drishyam",
+      "Andhadhun"
+    ],
+    [
+      "Stree",
+      "Bhool Bhulaiyaa"
+    ],
+    [
+      "Krrish",
+      "Ra.One"
+    ],
+    [
+      "Don",
+      "Baazigar"
+    ],
+    [
+      "Devdas",
+      "Padmaavat"
+    ],
+    [
+      "Bajirao Mastani",
+      "Jodhaa Akbar"
+    ],
+    [
+      "Mughal-e-Azam",
+      "Pakeezah"
+    ],
+    [
+      "Border",
+      "LOC Kargil"
+    ],
+    [
+      "Uri",
+      "Shershaah"
+    ],
+    [
+      "Raazi",
+      "Baby"
+    ],
+    [
+      "Special 26",
+      "A Wednesday"
+    ],
+    [
+      "Bhaag Milkha Bhaag",
+      "Mary Kom"
+    ],
+    [
+      "Chak De India",
+      "Iqbal"
+    ],
+    [
+      "Taare Zameen Par",
+      "Stanley Ka Dabba"
+    ],
+    [
+      "Rang De Basanti",
+      "Lakshya"
+    ],
+    [
+      "Jab We Met",
+      "Love Aaj Kal"
+    ],
+    [
+      "Hum Aapke Hain Koun",
+      "Hum Saath Saath Hain"
+    ],
+    [
+      "Maine Pyar Kiya",
+      "Saajan"
+    ],
+    [
+      "Dil To Pagal Hai",
+      "Mohabbatein"
+    ],
+    [
+      "Chennai Express",
+      "Happy New Year"
+    ],
+    [
+      "Om Shanti Om",
+      "Main Hoon Na"
+    ],
+    [
+      "Gadar",
+      "Border 2"
+    ],
+    [
+      "Sanju",
+      "Super 30"
+    ],
+    [
+      "Badhaai Ho",
+      "Dream Girl"
+    ],
+    [
+      "Tumbbad",
+      "Bulbbul"
+    ],
+    [
+      "Fukrey",
+      "Dhamaal"
+    ],
+    [
+      "Chhichhore",
+      "Kai Po Che"
+    ],
+    [
+      "Shah Rukh Khan",
+      "Salman Khan"
+    ],
+    [
+      "Aamir Khan",
+      "Akshay Kumar"
+    ],
+    [
+      "Hrithik Roshan",
+      "Tiger Shroff"
+    ],
+    [
+      "Ranveer Singh",
+      "Ranbir Kapoor"
+    ],
+    [
+      "Varun Dhawan",
+      "Kartik Aaryan"
+    ],
+    [
+      "Ajay Devgn",
+      "Sunny Deol"
+    ],
+    [
+      "Amitabh Bachchan",
+      "Dharmendra"
+    ],
+    [
+      "Rajinikanth",
+      "Kamal Haasan"
+    ],
+    [
+      "Prabhas",
+      "Allu Arjun"
+    ],
+    [
+      "Yash",
+      "Ram Charan"
+    ],
+    [
+      "Mahesh Babu",
+      "Jr NTR"
+    ],
+    [
+      "Deepika Padukone",
+      "Alia Bhatt"
+    ],
+    [
+      "Katrina Kaif",
+      "Kareena Kapoor"
+    ],
+    [
+      "Priyanka Chopra",
+      "Anushka Sharma"
+    ],
+    [
+      "Madhuri Dixit",
+      "Sridevi"
+    ],
+    [
+      "Aishwarya Rai",
+      "Sushmita Sen"
+    ],
+    [
+      "Kajol",
+      "Rani Mukerji"
+    ],
+    [
+      "Shraddha Kapoor",
+      "Kriti Sanon"
+    ],
+    [
+      "Sara Ali Khan",
+      "Janhvi Kapoor"
+    ],
+    [
+      "Tabu",
+      "Vidya Balan"
+    ],
+    [
+      "Kangana Ranaut",
+      "Taapsee Pannu"
+    ],
+    [
+      "Nawazuddin Siddiqui",
+      "Pankaj Tripathi"
+    ],
+    [
+      "Irrfan Khan",
+      "Manoj Bajpayee"
+    ],
+    [
+      "Rajkummar Rao",
+      "Ayushmann Khurrana"
+    ],
+    [
+      "Vicky Kaushal",
+      "Sidharth Malhotra"
+    ],
+    [
+      "Anupam Kher",
+      "Paresh Rawal"
+    ],
+    [
+      "Govinda",
+      "Mithun Chakraborty"
+    ],
+    [
+      "Anil Kapoor",
+      "Jackie Shroff"
+    ],
+    [
+      "Sanjay Dutt",
+      "Suniel Shetty"
+    ],
+    [
+      "Kapil Sharma",
+      "Sunil Grover"
+    ],
+    [
+      "Karan Johar",
+      "Rohit Shetty"
+    ],
+    [
+      "Sanjay Leela Bhansali",
+      "Rajkumar Hirani"
+    ],
+    [
+      "Farah Khan",
+      "Zoya Akhtar"
+    ],
+    [
+      "A. R. Rahman",
+      "Pritam"
+    ],
+    [
+      "Arijit Singh",
+      "Atif Aslam"
+    ],
+    [
+      "Shreya Ghoshal",
+      "Sunidhi Chauhan"
+    ],
+    [
+      "Lata Mangeshkar",
+      "Asha Bhosle"
+    ],
+    [
+      "Kishore Kumar",
+      "Mohammed Rafi"
+    ],
+    [
+      "Sonu Nigam",
+      "Udit Narayan"
+    ],
+    [
+      "Badshah",
+      "Honey Singh"
+    ],
+    [
+      "Diljit Dosanjh",
+      "Guru Randhawa"
+    ],
+    [
+      "Neha Kakkar",
+      "Dhvani Bhanushali"
+    ],
+    [
+      "Rekha",
+      "Hema Malini"
+    ],
+    [
+      "Raj Kapoor",
+      "Dev Anand"
+    ],
+    [
+      "Dilip Kumar",
+      "Rajesh Khanna"
+    ],
+    [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    [
+      "Shankar Mahadevan",
+      "Hariharan"
+    ],
+    [
+      "Titanic",
+      "Avatar"
+    ],
+    [
+      "Inception",
+      "Interstellar"
+    ],
+    [
+      "The Dark Knight",
+      "The Prestige"
+    ],
+    [
+      "Joker",
+      "Fight Club"
+    ],
+    [
+      "Gladiator",
+      "Troy"
+    ],
+    [
+      "Braveheart",
+      "300"
+    ],
+    [
+      "The Matrix",
+      "Terminator"
+    ],
+    [
+      "Jurassic Park",
+      "King Kong"
+    ],
+    [
+      "Godzilla",
+      "Pacific Rim"
+    ],
+    [
+      "Star Wars",
+      "Star Trek"
+    ],
+    [
+      "Alien",
+      "Predator"
+    ],
+    [
+      "Jaws",
+      "Piranha"
+    ],
+    [
+      "Home Alone",
+      "Mrs. Doubtfire"
+    ],
+    [
+      "Forrest Gump",
+      "The Shawshank Redemption"
+    ],
+    [
+      "The Godfather",
+      "Scarface"
+    ],
+    [
+      "Goodfellas",
+      "Casino"
+    ],
+    [
+      "Pulp Fiction",
+      "Kill Bill"
+    ],
+    [
+      "Django Unchained",
+      "Inglourious Basterds"
+    ],
+    [
+      "Fast & Furious",
+      "Mission Impossible"
+    ],
+    [
+      "James Bond",
+      "Jason Bourne"
+    ],
+    [
+      "John Wick",
+      "Taken"
+    ],
+    [
+      "Die Hard",
+      "Lethal Weapon"
+    ],
+    [
+      "Rocky",
+      "Creed"
+    ],
+    [
+      "Rambo",
+      "Commando"
+    ],
+    [
+      "Top Gun",
+      "Pearl Harbor"
+    ],
+    [
+      "Saving Private Ryan",
+      "Dunkirk"
+    ],
+    [
+      "Schindler's List",
+      "The Pianist"
+    ],
+    [
+      "The Lion King",
+      "Bambi"
+    ],
+    [
+      "Frozen",
+      "Tangled"
+    ],
+    [
+      "Toy Story",
+      "Cars"
+    ],
+    [
+      "Finding Nemo",
+      "Shark Tale"
+    ],
+    [
+      "Shrek",
+      "Madagascar"
+    ],
+    [
+      "Kung Fu Panda",
+      "Ice Age"
+    ],
+    [
+      "Despicable Me",
+      "Megamind"
+    ],
+    [
+      "Moana",
+      "Encanto"
+    ],
+    [
+      "Coco",
+      "Soul"
+    ],
+    [
+      "Up",
+      "Wall-E"
+    ],
+    [
+      "Inside Out",
+      "Zootopia"
+    ],
+    [
+      "Harry Potter",
+      "Lord of the Rings"
+    ],
+    [
+      "Narnia",
+      "The Hobbit"
+    ],
+    [
+      "Twilight",
+      "The Vampire Diaries"
+    ],
+    [
+      "The Hunger Games",
+      "Divergent"
+    ],
+    [
+      "Pirates of the Caribbean",
+      "National Treasure"
+    ],
+    [
+      "Indiana Jones",
+      "Tomb Raider"
+    ],
+    [
+      "Mamma Mia",
+      "La La Land"
+    ],
+    [
+      "Barbie",
+      "Oppenheimer"
+    ],
+    [
+      "Dune",
+      "Blade Runner"
+    ],
+    [
+      "Gravity",
+      "The Martian"
+    ],
+    [
+      "Parasite",
+      "Oldboy"
+    ],
+    [
+      "The Notebook",
+      "A Walk to Remember"
+    ],
+    [
+      "It",
+      "The Conjuring"
+    ],
+    [
+      "Annabelle",
+      "The Nun"
+    ],
+    [
+      "Scream",
+      "Halloween"
+    ],
+    [
+      "Final Destination",
+      "Saw"
+    ],
+    [
+      "Get Out",
+      "Us"
+    ],
+    [
+      "Ghostbusters",
+      "Men in Black"
+    ],
+    [
+      "Back to the Future",
+      "Looper"
+    ],
+    [
+      "Ocean's Eleven",
+      "The Italian Job"
+    ],
+    [
+      "Sherlock Holmes",
+      "Knives Out"
+    ],
+    [
+      "Beauty and the Beast",
+      "Cinderella"
+    ],
+    [
+      "Aladdin",
+      "The Jungle Book"
+    ],
+    [
+      "Bohemian Rhapsody",
+      "Rocketman"
+    ],
+    [
+      "The Wolf of Wall Street",
+      "The Big Short"
+    ],
+    [
+      "Whiplash",
+      "Black Swan"
+    ],
+    [
+      "Mad Max",
+      "Waterworld"
+    ],
+    [
+      "Leonardo DiCaprio",
+      "Brad Pitt"
+    ],
+    [
+      "Tom Cruise",
+      "Tom Hanks"
+    ],
+    [
+      "Johnny Depp",
+      "Keanu Reeves"
+    ],
+    [
+      "Will Smith",
+      "Eddie Murphy"
+    ],
+    [
+      "Dwayne Johnson",
+      "Vin Diesel"
+    ],
+    [
+      "Jason Statham",
+      "Bruce Willis"
+    ],
+    [
+      "Arnold Schwarzenegger",
+      "Sylvester Stallone"
+    ],
+    [
+      "Denzel Washington",
+      "Morgan Freeman"
+    ],
+    [
+      "Robert De Niro",
+      "Al Pacino"
+    ],
+    [
+      "Matt Damon",
+      "Mark Wahlberg"
+    ],
+    [
+      "Anne Hathaway",
+      "Emma Stone"
+    ],
+    [
+      "Jennifer Lawrence",
+      "Emma Watson"
+    ],
+    [
+      "Angelina Jolie",
+      "Julia Roberts"
+    ],
+    [
+      "Meryl Streep",
+      "Cate Blanchett"
+    ],
+    [
+      "Nicole Kidman",
+      "Charlize Theron"
+    ],
+    [
+      "Zendaya",
+      "Timothée Chalamet"
+    ],
+    [
+      "Ryan Gosling",
+      "Jake Gyllenhaal"
+    ],
+    [
+      "Daniel Radcliffe",
+      "Rupert Grint"
+    ],
+    [
+      "Steven Spielberg",
+      "James Cameron"
+    ],
+    [
+      "Christopher Nolan",
+      "Quentin Tarantino"
+    ],
+    [
+      "Martin Scorsese",
+      "Francis Ford Coppola"
+    ],
+    [
+      "Tim Burton",
+      "Wes Anderson"
+    ],
+    [
+      "Charlie Chaplin",
+      "Mr. Bean"
+    ],
+    [
+      "Jackie Chan",
+      "Bruce Lee"
+    ],
+    [
+      "Friends",
+      "How I Met Your Mother"
+    ],
+    [
+      "The Office",
+      "Parks and Recreation"
+    ],
+    [
+      "Breaking Bad",
+      "Better Call Saul"
+    ],
+    [
+      "Game of Thrones",
+      "House of the Dragon"
+    ],
+    [
+      "Stranger Things",
+      "Dark"
+    ],
+    [
+      "Money Heist",
+      "Squid Game"
+    ],
+    [
+      "Sherlock",
+      "House M.D."
+    ],
+    [
+      "Peaky Blinders",
+      "Narcos"
+    ],
+    [
+      "The Crown",
+      "Downton Abbey"
+    ],
+    [
+      "The Big Bang Theory",
+      "Young Sheldon"
+    ],
+    [
+      "Modern Family",
+      "Brooklyn Nine-Nine"
+    ],
+    [
+      "Wednesday",
+      "The Addams Family"
+    ],
+    [
+      "The Witcher",
+      "Vikings"
+    ],
+    [
+      "Lucifer",
+      "Supernatural"
+    ],
+    [
+      "Riverdale",
+      "Gossip Girl"
+    ],
+    [
+      "Sacred Games",
+      "Mirzapur"
+    ],
+    [
+      "Panchayat",
+      "Gullak"
+    ],
+    [
+      "The Family Man",
+      "Special Ops"
+    ],
+    [
+      "Scam 1992",
+      "Delhi Crime"
+    ],
+    [
+      "Kota Factory",
+      "TVF Pitchers"
+    ],
+    [
+      "Taarak Mehta Ka Ooltah Chashmah",
+      "FIR"
+    ],
+    [
+      "CID",
+      "Crime Patrol"
+    ],
+    [
+      "Kaun Banega Crorepati",
+      "Who Wants to Be a Millionaire"
+    ],
+    [
+      "Bigg Boss",
+      "Roadies"
+    ],
+    [
+      "Indian Idol",
+      "Sa Re Ga Ma Pa"
+    ],
+    [
+      "MasterChef",
+      "Hell's Kitchen"
+    ],
+    [
+      "Shark Tank",
+      "Dragon's Den"
+    ],
+    [
+      "The Kapil Sharma Show",
+      "Comedy Nights with Kapil"
+    ],
+    [
+      "Kyunki Saas Bhi Kabhi Bahu Thi",
+      "Kahaani Ghar Ghar Kii"
+    ],
+    [
+      "Ramayan",
+      "Mahabharat"
+    ],
+    [
+      "Shaktimaan",
+      "Captain Vyom"
+    ],
+    [
+      "Netflix",
+      "Amazon Prime"
+    ],
+    [
+      "Hotstar",
+      "ZEE5"
+    ],
+    [
+      "Sitcom",
+      "Soap opera"
+    ],
+    [
+      "Documentary",
+      "Docuseries"
+    ],
+    [
+      "Season",
+      "Episode"
+    ],
+    [
+      "Trailer",
+      "Teaser"
+    ],
+    [
+      "Naruto",
+      "Bleach"
+    ],
+    [
+      "One Piece",
+      "Dragon Ball Z"
+    ],
+    [
+      "Attack on Titan",
+      "Demon Slayer"
+    ],
+    [
+      "Death Note",
+      "Code Geass"
+    ],
+    [
+      "Pokemon",
+      "Digimon"
+    ],
+    [
+      "Doraemon",
+      "Shinchan"
+    ],
+    [
+      "Tom and Jerry",
+      "Mickey Mouse"
+    ],
+    [
+      "Oggy",
+      "Motu Patlu"
+    ],
+    [
+      "Chhota Bheem",
+      "Little Singham"
+    ],
+    [
+      "Ben 10",
+      "Powerpuff Girls"
+    ],
+    [
+      "SpongeBob",
+      "Patrick Star"
+    ],
+    [
+      "Scooby-Doo",
+      "Pink Panther"
+    ],
+    [
+      "Bugs Bunny",
+      "Daffy Duck"
+    ],
+    [
+      "Donald Duck",
+      "Scrooge McDuck"
+    ],
+    [
+      "Winnie the Pooh",
+      "Paddington"
+    ],
+    [
+      "Peppa Pig",
+      "Bluey"
+    ],
+    [
+      "Hello Kitty",
+      "My Melody"
+    ],
+    [
+      "Pikachu",
+      "Charmander"
+    ],
+    [
+      "Ash Ketchum",
+      "Misty"
+    ],
+    [
+      "Goku",
+      "Vegeta"
+    ],
+    [
+      "Luffy",
+      "Zoro"
+    ],
+    [
+      "Naruto",
+      "Sasuke"
+    ],
+    [
+      "Itachi",
+      "Madara"
+    ],
+    [
+      "Light Yagami",
+      "L"
+    ],
+    [
+      "Eren Yeager",
+      "Levi Ackerman"
+    ],
+    [
+      "Tanjiro",
+      "Zenitsu"
+    ],
+    [
+      "Saitama",
+      "Genos"
+    ],
+    [
+      "Gojo Satoru",
+      "Sukuna"
+    ],
+    [
+      "Jujutsu Kaisen",
+      "Chainsaw Man"
+    ],
+    [
+      "My Hero Academia",
+      "One Punch Man"
+    ],
+    [
+      "Studio Ghibli",
+      "Pixar"
+    ],
+    [
+      "Spirited Away",
+      "Howl's Moving Castle"
+    ],
+    [
+      "Totoro",
+      "Ponyo"
+    ],
+    [
+      "Sailor Moon",
+      "Cardcaptor Sakura"
+    ],
+    [
+      "Anime",
+      "Manga"
+    ],
+    [
+      "Cartoon",
+      "Comic"
+    ],
+    [
+      "Rick and Morty",
+      "Family Guy"
+    ],
+    [
+      "The Simpsons",
+      "South Park"
+    ],
+    [
+      "Avatar The Last Airbender",
+      "The Legend of Korra"
+    ],
+    [
+      "Phineas and Ferb",
+      "Kim Possible"
+    ],
+    [
+      "Teletubbies",
+      "Barney"
+    ],
+    [
+      "Gumball",
+      "Adventure Time"
+    ],
+    [
+      "Taylor Swift",
+      "Selena Gomez"
+    ],
+    [
+      "Beyonce",
+      "Rihanna"
+    ],
+    [
+      "Ed Sheeran",
+      "Justin Bieber"
+    ],
+    [
+      "Eminem",
+      "Drake"
+    ],
+    [
+      "Michael Jackson",
+      "Elvis Presley"
+    ],
+    [
+      "Lady Gaga",
+      "Katy Perry"
+    ],
+    [
+      "Billie Eilish",
+      "Dua Lipa"
+    ],
+    [
+      "Coldplay",
+      "Imagine Dragons"
+    ],
+    [
+      "The Beatles",
+      "Queen"
+    ],
+    [
+      "BTS",
+      "Blackpink"
+    ],
+    [
+      "Adele",
+      "Sia"
+    ],
+    [
+      "Shakira",
+      "Jennifer Lopez"
+    ],
+    [
+      "Bruno Mars",
+      "The Weeknd"
+    ],
+    [
+      "Linkin Park",
+      "Green Day"
+    ],
+    [
+      "Metallica",
+      "Iron Maiden"
+    ],
+    [
+      "Pink Floyd",
+      "Led Zeppelin"
+    ],
+    [
+      "AC/DC",
+      "Guns N' Roses"
+    ],
+    [
+      "One Direction",
+      "Jonas Brothers"
+    ],
+    [
+      "Post Malone",
+      "Travis Scott"
+    ],
+    [
+      "Kendrick Lamar",
+      "J. Cole"
+    ],
+    [
+      "Nirvana",
+      "Pearl Jam"
+    ],
+    [
+      "Rock",
+      "Metal"
+    ],
+    [
+      "Pop",
+      "Hip hop"
+    ],
+    [
+      "Jazz",
+      "Blues"
+    ],
+    [
+      "Ghazal",
+      "Qawwali"
+    ],
+    [
+      "Bhajan",
+      "Kirtan"
+    ],
+    [
+      "Rap",
+      "Freestyle"
+    ],
+    [
+      "DJ",
+      "Music producer"
+    ],
+    [
+      "Concert",
+      "Music festival"
+    ],
+    [
+      "Album",
+      "Single"
+    ],
+    [
+      "Lyrics",
+      "Melody"
+    ],
+    [
+      "Sitar",
+      "Sarod"
+    ],
+    [
+      "Flute",
+      "Harmonica"
+    ],
+    [
+      "Piano",
+      "Organ"
+    ],
+    [
+      "Guitar",
+      "Ukulele"
+    ],
+    [
+      "Violin",
+      "Cello"
+    ],
+    [
+      "Trumpet",
+      "Saxophone"
+    ],
+    [
+      "Karaoke",
+      "Open mic"
+    ],
+    [
+      "Sidhu Moose Wala",
+      "Karan Aujla"
+    ],
+    [
+      "Yo Yo Honey Singh",
+      "Raftaar"
+    ],
+    [
+      "Divine",
+      "Emiway Bantai"
+    ],
+    [
+      "Jubin Nautiyal",
+      "Darshan Raval"
+    ],
+    [
+      "Mika Singh",
+      "Daler Mehndi"
+    ],
+    [
+      "Coke Studio",
+      "MTV Unplugged"
+    ],
+    [
+      "Grammy",
+      "Oscar"
+    ],
+    [
+      "Filmfare",
+      "IIFA"
+    ],
+    [
+      "Anirudh",
+      "Devi Sri Prasad"
+    ],
+    [
+      "PUBG",
+      "Free Fire"
+    ],
+    [
+      "BGMI",
+      "Call of Duty"
+    ],
+    [
+      "Fortnite",
+      "Apex Legends"
+    ],
+    [
+      "Minecraft",
+      "Roblox"
+    ],
+    [
+      "GTA",
+      "Red Dead Redemption"
+    ],
+    [
+      "FIFA",
+      "PES"
+    ],
+    [
+      "Ludo King",
+      "Carrom Pool"
+    ],
+    [
+      "Candy Crush",
+      "Subway Surfers"
+    ],
+    [
+      "Temple Run",
+      "Jetpack Joyride"
+    ],
+    [
+      "Clash of Clans",
+      "Clash Royale"
+    ],
+    [
+      "Among Us",
+      "Mafia"
+    ],
+    [
+      "Valorant",
+      "CS:GO"
+    ],
+    [
+      "League of Legends",
+      "Dota 2"
+    ],
+    [
+      "Mario",
+      "Sonic"
+    ],
+    [
+      "Pac-Man",
+      "Tetris"
+    ],
+    [
+      "Zelda",
+      "Skyrim"
+    ],
+    [
+      "Fallout",
+      "Borderlands"
+    ],
+    [
+      "God of War",
+      "Assassin's Creed"
+    ],
+    [
+      "Resident Evil",
+      "Silent Hill"
+    ],
+    [
+      "Need for Speed",
+      "Asphalt"
+    ],
+    [
+      "PlayStation",
+      "Xbox"
+    ],
+    [
+      "Nintendo Switch",
+      "Steam Deck"
+    ],
+    [
+      "Controller",
+      "Joystick"
+    ],
+    [
+      "Twitch",
+      "YouTube Gaming"
+    ],
+    [
+      "Genshin Impact",
+      "Honkai Star Rail"
+    ],
+    [
+      "Angry Birds",
+      "Fruit Ninja"
+    ],
+    [
+      "Snake",
+      "Flappy Bird"
+    ],
+    [
+      "Dream11",
+      "MPL"
+    ],
+    [
+      "Pokemon Go",
+      "Ingress"
+    ],
+    [
+      "Wordle",
+      "Scrabble"
+    ],
+    [
+      "The Sims",
+      "Animal Crossing"
+    ],
+    [
+      "Stardew Valley",
+      "Harvest Moon"
+    ],
+    [
+      "Cyberpunk 2077",
+      "Watch Dogs"
+    ],
+    [
+      "The Witcher 3",
+      "Elden Ring"
+    ],
+    [
+      "Dark Souls",
+      "Sekiro"
+    ],
+    [
+      "Counter-Strike",
+      "Rainbow Six Siege"
+    ],
+    [
+      "Rocket League",
+      "Mortal Kombat"
+    ],
+    [
+      "Tekken",
+      "Street Fighter"
+    ],
+    [
+      "Overwatch",
+      "Team Fortress"
+    ],
+    [
+      "Pac-Man",
+      "Space Invaders"
+    ],
+    [
+      "Ram",
+      "Krishna"
+    ],
+    [
+      "Hanuman",
+      "Arjun"
+    ],
+    [
+      "Ravan",
+      "Kansa"
+    ],
+    [
+      "Shiva",
+      "Vishnu"
+    ],
+    [
+      "Brahma",
+      "Indra"
+    ],
+    [
+      "Lakshmi",
+      "Saraswati"
+    ],
+    [
+      "Durga",
+      "Kali"
+    ],
+    [
+      "Ganesh",
+      "Kartikeya"
+    ],
+    [
+      "Sita",
+      "Draupadi"
+    ],
+    [
+      "Karna",
+      "Duryodhan"
+    ],
+    [
+      "Bhishma",
+      "Dronacharya"
+    ],
+    [
+      "Yudhishthir",
+      "Bhim"
+    ],
+    [
+      "Gita",
+      "Vedas"
+    ],
+    [
+      "Ayodhya",
+      "Dwarka"
+    ],
+    [
+      "Kurukshetra",
+      "Lanka"
+    ],
+    [
+      "Zeus",
+      "Poseidon"
+    ],
+    [
+      "Odin",
+      "Zeus"
+    ],
+    [
+      "Athena",
+      "Artemis"
+    ],
+    [
+      "Hercules",
+      "Achilles"
+    ],
+    [
+      "Medusa",
+      "Sphinx"
+    ],
+    [
+      "Hades",
+      "Lucifer"
+    ],
+    [
+      "Cleopatra",
+      "Nefertiti"
+    ],
+    [
+      "Pharaoh",
+      "Emperor"
+    ],
+    [
+      "Julius Caesar",
+      "Augustus"
+    ],
+    [
+      "Alexander",
+      "Napoleon"
+    ],
+    [
+      "Genghis Khan",
+      "Attila"
+    ],
+    [
+      "Akbar",
+      "Ashoka"
+    ],
+    [
+      "Shah Jahan",
+      "Aurangzeb"
+    ],
+    [
+      "Shivaji",
+      "Maharana Pratap"
+    ],
+    [
+      "Rani Lakshmibai",
+      "Razia Sultan"
+    ],
+    [
+      "Gandhi",
+      "Nehru"
+    ],
+    [
+      "Subhas Chandra Bose",
+      "Bhagat Singh"
+    ],
+    [
+      "Ambedkar",
+      "Sardar Patel"
+    ],
+    [
+      "Tipu Sultan",
+      "Hyder Ali"
+    ],
+    [
+      "Chanakya",
+      "Birbal"
+    ],
+    [
+      "Tenali Rama",
+      "Gopal Bhar"
+    ],
+    [
+      "Mughals",
+      "Rajputs"
+    ],
+    [
+      "Maurya",
+      "Gupta"
+    ],
+    [
+      "British",
+      "Portuguese"
+    ],
+    [
+      "Quit India",
+      "Dandi March"
+    ],
+    [
+      "Qutub Minar",
+      "India Gate"
+    ],
+    [
+      "Red Fort",
+      "Agra Fort"
+    ],
+    [
+      "Ajanta",
+      "Ellora"
+    ],
+    [
+      "Hampi",
+      "Khajuraho"
+    ],
+    [
+      "Titanic",
+      "Lusitania"
+    ],
+    [
+      "Vikings",
+      "Pirates"
+    ],
+    [
+      "Knights",
+      "Gladiators"
+    ],
+    [
+      "Roman",
+      "Greek"
+    ],
+    [
+      "Dinosaurs",
+      "Mammoths"
+    ],
+    [
+      "Newton",
+      "Einstein"
+    ],
+    [
+      "Tesla",
+      "Edison"
+    ],
+    [
+      "Darwin",
+      "Galileo"
+    ],
+    [
+      "Kalam",
+      "Vikram Sarabhai"
+    ],
+    [
+      "ISRO",
+      "NASA"
+    ],
+    [
+      "Chandrayaan",
+      "Mangalyaan"
+    ],
+    [
+      "India",
+      "Pakistan"
+    ],
+    [
+      "India",
+      "China"
+    ],
+    [
+      "Nepal",
+      "Bhutan"
+    ],
+    [
+      "Sri Lanka",
+      "Maldives"
+    ],
+    [
+      "Bangladesh",
+      "Myanmar"
+    ],
+    [
+      "USA",
+      "Canada"
+    ],
+    [
+      "UK",
+      "Ireland"
+    ],
+    [
+      "Australia",
+      "New Zealand"
+    ],
+    [
+      "Japan",
+      "South Korea"
+    ],
+    [
+      "Dubai",
+      "Abu Dhabi"
+    ],
+    [
+      "Saudi Arabia",
+      "Qatar"
+    ],
+    [
+      "Singapore",
+      "Malaysia"
+    ],
+    [
+      "Thailand",
+      "Vietnam"
+    ],
+    [
+      "Indonesia",
+      "Philippines"
+    ],
+    [
+      "Russia",
+      "Ukraine"
+    ],
+    [
+      "Germany",
+      "Austria"
+    ],
+    [
+      "France",
+      "Belgium"
+    ],
+    [
+      "Italy",
+      "Greece"
+    ],
+    [
+      "Spain",
+      "Mexico"
+    ],
+    [
+      "Switzerland",
+      "Sweden"
+    ],
+    [
+      "Norway",
+      "Denmark"
+    ],
+    [
+      "Egypt",
+      "Morocco"
+    ],
+    [
+      "Nigeria",
+      "Kenya"
+    ],
+    [
+      "South Africa",
+      "Zimbabwe"
+    ],
+    [
+      "Brazil",
+      "Chile"
+    ],
+    [
+      "Turkey",
+      "Iran"
+    ],
+    [
+      "Bangalore",
+      "Hyderabad"
+    ],
+    [
+      "Chennai",
+      "Kolkata"
+    ],
+    [
+      "Pune",
+      "Ahmedabad"
+    ],
+    [
+      "Jaipur",
+      "Udaipur"
+    ],
+    [
+      "Lucknow",
+      "Kanpur"
+    ],
+    [
+      "Goa",
+      "Kerala"
+    ],
+    [
+      "Manali",
+      "Shimla"
+    ],
+    [
+      "Kashmir",
+      "Ladakh"
+    ],
+    [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    [
+      "Varanasi",
+      "Prayagraj"
+    ],
+    [
+      "Amritsar",
+      "Chandigarh"
+    ],
+    [
+      "Gujarat",
+      "Rajasthan"
+    ],
+    [
+      "Punjab",
+      "Haryana"
+    ],
+    [
+      "Bihar",
+      "Jharkhand"
+    ],
+    [
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    [
+      "Maharashtra",
+      "Madhya Pradesh"
+    ],
+    [
+      "Himalayas",
+      "Alps"
+    ],
+    [
+      "Thar",
+      "Sahara"
+    ],
+    [
+      "New York",
+      "Los Angeles"
+    ],
+    [
+      "London",
+      "Paris"
+    ],
+    [
+      "Tokyo",
+      "Seoul"
+    ],
+    [
+      "Bangkok",
+      "Bali"
+    ],
+    [
+      "Sydney",
+      "Melbourne"
+    ],
+    [
+      "Eiffel Tower",
+      "Big Ben"
+    ],
+    [
+      "Statue of Liberty",
+      "Golden Gate Bridge"
+    ],
+    [
+      "Great Wall of China",
+      "Pyramids of Giza"
+    ],
+    [
+      "Burj Khalifa",
+      "Empire State Building"
+    ],
+    [
+      "Colosseum",
+      "Leaning Tower of Pisa"
+    ],
+    [
+      "Niagara Falls",
+      "Victoria Falls"
+    ],
+    [
+      "Amazon",
+      "Nile"
+    ],
+    [
+      "Everest",
+      "K2"
+    ],
+    [
+      "Pacific",
+      "Atlantic"
+    ],
+    [
+      "Asia",
+      "Europe"
+    ],
+    [
+      "Africa",
+      "Antarctica"
+    ],
+    [
+      "Sahara",
+      "Gobi"
+    ],
+    [
+      "Maths",
+      "Physics"
+    ],
+    [
+      "Chemistry",
+      "Biology"
+    ],
+    [
+      "History",
+      "Geography"
+    ],
+    [
+      "Hindi",
+      "Sanskrit"
+    ],
+    [
+      "English",
+      "French"
+    ],
+    [
+      "Teacher",
+      "Principal"
+    ],
+    [
+      "Homework",
+      "Assignment"
+    ],
+    [
+      "Exam",
+      "Quiz"
+    ],
+    [
+      "Result",
+      "Marksheet"
+    ],
+    [
+      "Notebook",
+      "Textbook"
+    ],
+    [
+      "Blackboard",
+      "Whiteboard"
+    ],
+    [
+      "Uniform",
+      "ID card"
+    ],
+    [
+      "Bell",
+      "Alarm"
+    ],
+    [
+      "Recess",
+      "Lunch break"
+    ],
+    [
+      "Assembly",
+      "Prayer"
+    ],
+    [
+      "Class monitor",
+      "Prefect"
+    ],
+    [
+      "Topper",
+      "Backbencher"
+    ],
+    [
+      "Cheating",
+      "Copying"
+    ],
+    [
+      "Scholarship",
+      "Education loan"
+    ],
+    [
+      "Engineering",
+      "Medical"
+    ],
+    [
+      "MBA",
+      "CA"
+    ],
+    [
+      "IIT",
+      "NIT"
+    ],
+    [
+      "UPSC",
+      "SSC"
+    ],
+    [
+      "NEET",
+      "JEE"
+    ],
+    [
+      "Hostel",
+      "PG"
+    ],
+    [
+      "Degree",
+      "Diploma"
+    ],
+    [
+      "Semester",
+      "Term"
+    ],
+    [
+      "Placement",
+      "Internship"
+    ],
+    [
+      "Viva",
+      "Presentation"
+    ],
+    [
+      "Thesis",
+      "Project"
+    ],
+    [
+      "Attendance",
+      "Roll call"
+    ],
+    [
+      "Chalk",
+      "Marker"
+    ],
+    [
+      "Calculator",
+      "Abacus"
+    ],
+    [
+      "Compass",
+      "Protractor"
+    ],
+    [
+      "Ruler",
+      "Scale"
+    ],
+    [
+      "Atlas",
+      "Globe"
+    ],
+    [
+      "Dictionary",
+      "Thesaurus"
+    ],
+    [
+      "Heart",
+      "Lungs"
+    ],
+    [
+      "Brain",
+      "Mind"
+    ],
+    [
+      "Liver",
+      "Kidney"
+    ],
+    [
+      "Eye",
+      "Ear"
+    ],
+    [
+      "Nose",
+      "Mouth"
+    ],
+    [
+      "Teeth",
+      "Tongue"
+    ],
+    [
+      "Hand",
+      "Foot"
+    ],
+    [
+      "Finger",
+      "Toe"
+    ],
+    [
+      "Knee",
+      "Elbow"
+    ],
+    [
+      "Shoulder",
+      "Hip"
+    ],
+    [
+      "Skin",
+      "Hair"
+    ],
+    [
+      "Beard",
+      "Moustache"
+    ],
+    [
+      "Blood",
+      "Sweat"
+    ],
+    [
+      "Fever",
+      "Cold"
+    ],
+    [
+      "Cough",
+      "Sneeze"
+    ],
+    [
+      "Headache",
+      "Migraine"
+    ],
+    [
+      "Doctor",
+      "Dentist"
+    ],
+    [
+      "Tablet",
+      "Capsule"
+    ],
+    [
+      "Syrup",
+      "Injection"
+    ],
+    [
+      "Bandage",
+      "Plaster"
+    ],
+    [
+      "Vitamin",
+      "Protein"
+    ],
+    [
+      "Gym",
+      "Diet"
+    ],
+    [
+      "Sleep",
+      "Nap"
+    ],
+    [
+      "Dream",
+      "Nightmare"
+    ],
+    [
+      "Yawn",
+      "Hiccup"
+    ],
+    [
+      "Smile",
+      "Laugh"
+    ],
+    [
+      "Cry",
+      "Scream"
+    ],
+    [
+      "Hug",
+      "Kiss"
+    ],
+    [
+      "Dimple",
+      "Freckle"
+    ],
+    [
+      "Glasses",
+      "Contact lens"
+    ],
+    [
+      "Thermometer",
+      "Stethoscope"
+    ],
+    [
+      "Mask",
+      "Sanitizer"
+    ],
+    [
+      "Vaccine",
+      "Medicine"
+    ],
+    [
+      "Yoga",
+      "Meditation"
+    ],
+    [
+      "Ayurveda",
+      "Homeopathy"
+    ],
+    [
+      "Eid",
+      "Ramadan"
+    ],
+    [
+      "Christmas",
+      "New Year"
+    ],
+    [
+      "Navratri",
+      "Durga Puja"
+    ],
+    [
+      "Raksha Bandhan",
+      "Bhai Dooj"
+    ],
+    [
+      "Karwa Chauth",
+      "Teej"
+    ],
+    [
+      "Ganesh Chaturthi",
+      "Janmashtami"
+    ],
+    [
+      "Onam",
+      "Pongal"
+    ],
+    [
+      "Lohri",
+      "Baisakhi"
+    ],
+    [
+      "Halloween",
+      "Thanksgiving"
+    ],
+    [
+      "Valentine's Day",
+      "Friendship Day"
+    ],
+    [
+      "Birthday",
+      "Anniversary"
+    ],
+    [
+      "Wedding",
+      "Engagement"
+    ],
+    [
+      "Mehendi",
+      "Sangeet"
+    ],
+    [
+      "Haldi",
+      "Tilak"
+    ],
+    [
+      "Baraat",
+      "Vidaai"
+    ],
+    [
+      "Bride",
+      "Groom"
+    ],
+    [
+      "Gift",
+      "Surprise"
+    ],
+    [
+      "Balloon",
+      "Bubble"
+    ],
+    [
+      "Firecracker",
+      "Sparkler"
+    ],
+    [
+      "Rangoli",
+      "Mandala"
+    ],
+    [
+      "Diya",
+      "Lantern"
+    ],
+    [
+      "Republic Day",
+      "Independence Day"
+    ],
+    [
+      "Gandhi Jayanti",
+      "Children's Day"
+    ],
+    [
+      "Teachers' Day",
+      "Mother's Day"
+    ],
+    [
+      "Sunday",
+      "Saturday"
+    ],
+    [
+      "Morning",
+      "Evening"
+    ],
+    [
+      "Weekend",
+      "Holiday"
+    ],
+    [
+      "Nike",
+      "Adidas"
+    ],
+    [
+      "Puma",
+      "Reebok"
+    ],
+    [
+      "Zara",
+      "H&M"
+    ],
+    [
+      "Levi's",
+      "Wrangler"
+    ],
+    [
+      "Gucci",
+      "Louis Vuitton"
+    ],
+    [
+      "Rolex",
+      "Casio"
+    ],
+    [
+      "Apple",
+      "Samsung"
+    ],
+    [
+      "OnePlus",
+      "Xiaomi"
+    ],
+    [
+      "Google Pixel",
+      "iPhone"
+    ],
+    [
+      "Sony",
+      "LG"
+    ],
+    [
+      "Dell",
+      "HP"
+    ],
+    [
+      "Intel",
+      "AMD"
+    ],
+    [
+      "McDonald's",
+      "KFC"
+    ],
+    [
+      "Domino's",
+      "Pizza Hut"
+    ],
+    [
+      "Subway",
+      "Burger King"
+    ],
+    [
+      "Starbucks",
+      "Cafe Coffee Day"
+    ],
+    [
+      "Coca-Cola",
+      "Thums Up"
+    ],
+    [
+      "Amul",
+      "Mother Dairy"
+    ],
+    [
+      "Parle-G",
+      "Britannia"
+    ],
+    [
+      "Dairy Milk",
+      "KitKat"
+    ],
+    [
+      "Oreo",
+      "Hide & Seek"
+    ],
+    [
+      "Lay's",
+      "Kurkure"
+    ],
+    [
+      "Colgate",
+      "Pepsodent"
+    ],
+    [
+      "Dove",
+      "Lux"
+    ],
+    [
+      "Surf Excel",
+      "Ariel"
+    ],
+    [
+      "Fevicol",
+      "Feviquick"
+    ],
+    [
+      "Dettol",
+      "Savlon"
+    ],
+    [
+      "Tata",
+      "Reliance"
+    ],
+    [
+      "Mahindra",
+      "Maruti"
+    ],
+    [
+      "Hero",
+      "Bajaj"
+    ],
+    [
+      "Royal Enfield",
+      "Jawa"
+    ],
+    [
+      "Honda",
+      "Yamaha"
+    ],
+    [
+      "Suzuki",
+      "Kawasaki"
+    ],
+    [
+      "Ferrari",
+      "Lamborghini"
+    ],
+    [
+      "BMW",
+      "Mercedes"
+    ],
+    [
+      "Audi",
+      "Volkswagen"
+    ],
+    [
+      "Toyota",
+      "Nissan"
+    ],
+    [
+      "Tesla",
+      "BYD"
+    ],
+    [
+      "Rolls-Royce",
+      "Bentley"
+    ],
+    [
+      "Porsche",
+      "Bugatti"
+    ],
+    [
+      "Ford",
+      "Chevrolet"
+    ],
+    [
+      "Jeep",
+      "Land Rover"
+    ],
+    [
+      "Fortuner",
+      "Innova"
+    ],
+    [
+      "Swift",
+      "Baleno"
+    ],
+    [
+      "Thar",
+      "Bolero"
+    ],
+    [
+      "Scorpio",
+      "XUV700"
+    ],
+    [
+      "Creta",
+      "Seltos"
+    ],
+    [
+      "Nexon",
+      "Punch"
+    ],
+    [
+      "Alto",
+      "WagonR"
+    ],
+    [
+      "Pulsar",
+      "Apache"
+    ],
+    [
+      "Activa",
+      "Jupiter"
+    ],
+    [
+      "Bullet",
+      "KTM"
+    ],
+    [
+      "Tanishq",
+      "Malabar"
+    ],
+    [
+      "Titan",
+      "Fastrack"
+    ],
+    [
+      "Ray-Ban",
+      "Oakley"
+    ],
+    [
+      "IKEA",
+      "Pepperfry"
+    ],
+    [
+      "Amazon",
+      "Walmart"
+    ],
+    [
+      "Google",
+      "Yahoo"
+    ],
+    [
+      "Uber",
+      "Rapido"
+    ],
+    [
+      "Zomato",
+      "Blinkit"
+    ],
+    [
+      "Paytm",
+      "Google Pay"
+    ],
+    [
+      "Jio",
+      "Airtel"
+    ],
+    [
+      "SBI",
+      "HDFC"
+    ],
+    [
+      "Harry Potter",
+      "Ron Weasley"
+    ],
+    [
+      "Hermione",
+      "Luna Lovegood"
+    ],
+    [
+      "Dumbledore",
+      "Gandalf"
+    ],
+    [
+      "Voldemort",
+      "Sauron"
+    ],
+    [
+      "Hogwarts",
+      "Durmstrang"
+    ],
+    [
+      "Gryffindor",
+      "Slytherin"
+    ],
+    [
+      "Hufflepuff",
+      "Ravenclaw"
+    ],
+    [
+      "Quidditch",
+      "Polo"
+    ],
+    [
+      "Snape",
+      "McGonagall"
+    ],
+    [
+      "Hagrid",
+      "Dobby"
+    ],
+    [
+      "Dementor",
+      "Ringwraith"
+    ],
+    [
+      "Wand",
+      "Broomstick"
+    ],
+    [
+      "Hedwig",
+      "Fawkes"
+    ],
+    [
+      "Frodo",
+      "Samwise"
+    ],
+    [
+      "Aragorn",
+      "Legolas"
+    ],
+    [
+      "Hobbit",
+      "Elf"
+    ],
+    [
+      "Dwarf",
+      "Orc"
+    ],
+    [
+      "Dragon",
+      "Dinosaur"
+    ],
+    [
+      "Unicorn",
+      "Pegasus"
+    ],
+    [
+      "Mermaid",
+      "Siren"
+    ],
+    [
+      "Genie",
+      "Jinn"
+    ],
+    [
+      "Jon Snow",
+      "Daenerys"
+    ],
+    [
+      "Tyrion",
+      "Cersei"
+    ],
+    [
+      "Winterfell",
+      "King's Landing"
+    ],
+    [
+      "Starks",
+      "Lannisters"
+    ],
+    [
+      "White Walker",
+      "Night King"
+    ],
+    [
+      "Iron Throne",
+      "Crown"
+    ],
+    [
+      "Katniss",
+      "Tris"
+    ],
+    [
+      "Percy Jackson",
+      "Eragon"
+    ],
+    [
+      "Alice in Wonderland",
+      "Peter Pan"
+    ],
+    [
+      "Cinderella",
+      "Snow White"
+    ],
+    [
+      "Rapunzel",
+      "Elsa"
+    ],
+    [
+      "Sleeping Beauty",
+      "Belle"
+    ],
+    [
+      "Pinocchio",
+      "Geppetto"
+    ],
+    [
+      "Love",
+      "Crush"
+    ],
+    [
+      "Friendship",
+      "Relationship"
+    ],
+    [
+      "Happy",
+      "Excited"
+    ],
+    [
+      "Angry",
+      "Annoyed"
+    ],
+    [
+      "Fear",
+      "Anxiety"
+    ],
+    [
+      "Dream",
+      "Ambition"
+    ],
+    [
+      "Luck",
+      "Fate"
+    ],
+    [
+      "Money",
+      "Cash"
+    ],
+    [
+      "Credit card",
+      "Debit card"
+    ],
+    [
+      "Loan",
+      "EMI"
+    ],
+    [
+      "Salary",
+      "Pension"
+    ],
+    [
+      "Stock",
+      "Mutual fund"
+    ],
+    [
+      "Bank",
+      "Locker"
+    ],
+    [
+      "Tax",
+      "GST"
+    ],
+    [
+      "Coin",
+      "Note"
+    ],
+    [
+      "Shop",
+      "Supermarket"
+    ],
+    [
+      "Lottery",
+      "Gambling"
+    ],
+    [
+      "Casino",
+      "Poker"
+    ],
+    [
+      "Joker",
+      "Jester"
+    ],
+    [
+      "Clown",
+      "Mime"
+    ],
+    [
+      "Ghost",
+      "Spirit"
+    ],
+    [
+      "Alien",
+      "UFO"
+    ],
+    [
+      "Robot",
+      "Drone"
+    ],
+    [
+      "Time machine",
+      "Teleporter"
+    ],
+    [
+      "Camera",
+      "Binoculars"
+    ],
+    [
+      "Telescope",
+      "Microscope"
+    ],
+    [
+      "Map",
+      "GPS"
+    ],
+    [
+      "Lock",
+      "Password"
+    ],
+    [
+      "Fingerprint",
+      "Face ID"
+    ],
+    [
+      "CCTV",
+      "Spy cam"
+    ],
+    [
+      "Handcuffs",
+      "Rope"
+    ],
+    [
+      "Gun",
+      "Sword"
+    ],
+    [
+      "Bow",
+      "Spear"
+    ],
+    [
+      "Shield",
+      "Armor"
+    ],
+    [
+      "Bomb",
+      "Missile"
+    ],
+    [
+      "Flag",
+      "Banner"
+    ],
+    [
+      "Statue",
+      "Monument"
+    ],
+    [
+      "Letter",
+      "Postcard"
+    ],
+    [
+      "Newspaper",
+      "Magazine"
+    ],
+    [
+      "Comic",
+      "Novel"
+    ],
+    [
+      "Poem",
+      "Story"
+    ],
+    [
+      "Bell",
+      "Whistle"
+    ],
+    [
+      "Drum",
+      "Bugle"
+    ],
+    [
+      "Balloon",
+      "Parachute"
+    ],
+    [
+      "Sponge",
+      "Cotton"
+    ],
+    [
+      "Needle",
+      "Pin"
+    ],
+    [
+      "Button",
+      "Zip"
+    ],
+    [
+      "Matchbox",
+      "Lighter"
+    ],
+    [
+      "Fire",
+      "Smoke"
+    ]
+  ]
+}
