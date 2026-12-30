@@ -5,7 +5,7 @@ const {randomBytes,randomUUID,randomInt}=require('node:crypto');
 const bank=require('./word-pairs.json');
 const publicDir=__dirname;
 const categories=Object.keys(bank);
-const assets=new Map([['/','index.html'],['/index.html','index.html'],['/app.js','app.js'],['/app.css','app.css']]);
+const assets=new Map([['/','index.html'],['/index.html','index.html'],['/app.js','app.js'],['/app.css','app.css'],['/undercover-online-offline.html','undercover-online-offline.html']]);
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8'};
 function shuffle(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=randomInt(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
 function fail(message,status=400){const e=new Error(message);e.status=status;throw e}
